@@ -1,3 +1,5 @@
+
+
 # 基于vue2.0 + vuex + bootstrap 开发的本地笔记应用
 
 > 本应用采用 vue 2.0 + vuex + bootstrap + webpack + localStorage, 实现了一个简单的类似于Evernote的本地笔记应用。
@@ -38,9 +40,8 @@
 本项目是使用vue-cli脚手架生成的项目，可以从我的github上clone下来
 
   ``` bash
-  git clone https://github.com/chenmf6/vue-note.git
-  cd vue-note
+  git clone https://github.com/chenmf6/vue2-note.git
+  cd vue2-note
   npm install
   npm run dev
   ```
-  
